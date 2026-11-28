@@ -1,7 +1,10 @@
-## Hi there 👋
-I am a student and a coder.
+## 你好！ 👋
+我是一个业余编码的学生，平时周末上线，喜欢vibe coding。
 
-Please follow my bilibili account! Thank you!
+我的技术栈：C++、Qt和Python，会一点点Vue和JavaScript。
 
-My website: [www.aero8m.cn](https://www.aero8m.cn)
-My Bilibili account: [Aero8m的个人空间](https://space.bilibili.com/1911529131)
+欢迎关注我的B站账号，也欢迎来我的网站看看。
+
+我的网站：[www.aero8m.cn](https://www.aero8m.cn)
+
+B站账号：[Aero8m的个人空间](https://space.bilibili.com/1911529131)
